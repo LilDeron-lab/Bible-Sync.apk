@@ -1,0 +1,6 @@
+{
+  "name": "BibleSync",
+  "description": "Offline KJV and Biblica Toleo Wazi Neno Bible with split-screen verse comparison, full-text search, bookmarks, highlights, daily verse notifications, and categorized study notes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
